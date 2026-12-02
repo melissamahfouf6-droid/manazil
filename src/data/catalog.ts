@@ -1,0 +1,263 @@
+import type { Lead, Person, Property } from "@/lib/domain";
+
+export const LAYLA = "11111111-1111-4111-8111-111111111111";
+export const OMAR = "22222222-2222-4222-8222-222222222222";
+export const NOURA = "33333333-3333-4333-8333-333333333333";
+
+export const people: Person[] = [
+  {
+    id: LAYLA,
+    name: "Layla Hassan",
+    email: "layla.hassan@manazil.demo",
+    role: "agent",
+  },
+  {
+    id: OMAR,
+    name: "Omar Al-Mutairi",
+    email: "omar.mutairi@manazil.demo",
+    role: "agent",
+  },
+  {
+    id: NOURA,
+    name: "Noura Al-Sabah",
+    email: "noura.alsabah@manazil.demo",
+    role: "admin",
+  },
+];
+
+export const properties: Property[] = [
+  {
+    id: "10000000-0000-4000-8000-000000000001",
+    agentId: LAYLA,
+    publication: "published",
+    purpose: "rent",
+    type: "apartment",
+    governorate: "hawalli",
+    city: "salmiya",
+    bedrooms: 2,
+    baths: 2,
+    areaSqm: 118,
+    priceKwd: 450,
+    titleEn: "Sea-facing apartment on Salem Al-Mubarak",
+    titleAr: "شقة مطلة على البحر في شارع سالم المبارك",
+    descriptionEn:
+      "A second-floor apartment one street back from Salmiya beach. The living room faces the Gulf, the kitchen was refitted in 2024, and the building has covered parking.",
+    descriptionAr:
+      "شقة في الدور الثاني، على بعد شارع واحد من شاطئ السالمية. غرفة المعيشة تطل على الخليج، والمطبخ جُدّد في 2024، وفي المبنى موقف مغطى.",
+    image: "/listings/salmiya.jpg",
+  },
+  {
+    id: "10000000-0000-4000-8000-000000000002",
+    agentId: OMAR,
+    publication: "published",
+    purpose: "sale",
+    type: "villa",
+    governorate: "hawalli",
+    city: "bayan",
+    bedrooms: 5,
+    baths: 6,
+    areaSqm: 640,
+    priceKwd: 285000,
+    titleEn: "Corner villa on a quiet Bayan block",
+    titleAr: "فيلا زاوية في مربع هادئ ببيان",
+    descriptionEn:
+      "A 1989 villa rebuilt in 2019, with a diwaniya, a maid's room, and a garden that opens to two streets. The plot is 750 square metres.",
+    descriptionAr:
+      "فيلا من 1989 أُعيد بناؤها في 2019، وفيها ديوانية وغرفة عاملة وحديقة تفتح على شارعين. مساحة القسيمة 750 متراً مربعاً.",
+    image: "/listings/bayan.jpg",
+  },
+  {
+    id: "10000000-0000-4000-8000-000000000003",
+    agentId: LAYLA,
+    publication: "published",
+    purpose: "sale",
+    type: "office",
+    governorate: "capital",
+    city: "kuwait-city",
+    bedrooms: 0,
+    baths: 2,
+    areaSqm: 210,
+    priceKwd: 175000,
+    titleEn: "Fitted office off Fahad Al-Salem Street",
+    titleAr: "مكتب مجهّز قرب شارع فهد السالم",
+    descriptionEn:
+      "An open floor with four meeting rooms and a reception, in a tower with weekend security. Suitable for a professional practice that needs a Capital address.",
+    descriptionAr:
+      "طابق مفتوح فيه أربع غرف اجتماعات واستقبال، في برج بحراسة نهاية الأسبوع. يناسب مكتباً مهنياً يحتاج عنواناً في العاصمة.",
+    image: "/listings/office.jpg",
+  },
+  {
+    id: "10000000-0000-4000-8000-000000000004",
+    agentId: OMAR,
+    publication: "published",
+    purpose: "sale",
+    type: "apartment",
+    governorate: "capital",
+    city: "sharq",
+    bedrooms: 3,
+    baths: 3,
+    areaSqm: 186,
+    priceKwd: 145000,
+    titleEn: "High floor in a Sharq seafront tower",
+    titleAr: "دور مرتفع في برج على واجهة شرق",
+    descriptionEn:
+      "Three bedrooms, a maid's room, and a balcony looking toward the dhow harbour. The building was finished in 2021 and the service charge is paid through June.",
+    descriptionAr:
+      "ثلاث غرف نوم وغرفة عاملة وشرفة نحو ميناء المراكب. اكتمل المبنى في 2021 ورسوم الخدمات مدفوعة حتى يونيو.",
+    image: "/listings/sharq.jpg",
+  },
+  {
+    id: "10000000-0000-4000-8000-000000000005",
+    agentId: LAYLA,
+    publication: "published",
+    purpose: "rent",
+    type: "apartment",
+    governorate: "ahmadi",
+    city: "fahaheel",
+    bedrooms: 1,
+    baths: 1,
+    areaSqm: 68,
+    priceKwd: 280,
+    titleEn: "One-bedroom walk-up near Fahaheel souq",
+    titleAr: "شقة غرفة واحدة قرب سوق الفحيحيل",
+    descriptionEn:
+      "A compact first-floor flat, five minutes on foot from the fish market. The annual contract includes a split air conditioner that was replaced last summer.",
+    descriptionAr:
+      "شقة صغيرة في الدور الأول، على خمس دقائق مشياً من سوق السمك. العقد السنوي يشمل مكيفاً منفصلاً استُبدل الصيف الماضي.",
+    image: "/listings/fahaheel.jpg",
+  },
+  {
+    id: "10000000-0000-4000-8000-000000000006",
+    agentId: OMAR,
+    publication: "published",
+    purpose: "sale",
+    type: "land",
+    governorate: "mubarak",
+    city: "sabah-al-salem",
+    bedrooms: 0,
+    baths: 0,
+    areaSqm: 400,
+    priceKwd: 92000,
+    titleEn: "Residential plot in Sabah Al-Salem",
+    titleAr: "قسيمة سكنية في صباح السالم",
+    descriptionEn:
+      "A 400 square metre residential plot on a paved street, with electricity and water at the boundary. Building permit drawings are not included.",
+    descriptionAr:
+      "قسيمة سكنية مساحتها 400 متر مربع على شارع مسفلت، والكهرباء والماء عند الحد. مخططات رخصة البناء غير مشمولة.",
+    image: "/listings/land.jpg",
+  },
+  {
+    id: "10000000-0000-4000-8000-000000000007",
+    agentId: LAYLA,
+    publication: "published",
+    purpose: "rent",
+    type: "villa",
+    governorate: "hawalli",
+    city: "jabriya",
+    bedrooms: 4,
+    baths: 5,
+    areaSqm: 480,
+    priceKwd: 1200,
+    titleEn: "Family villa behind Jabriya co-op",
+    titleAr: "فيلا عائلية خلف جمعية الجابرية",
+    descriptionEn:
+      "Four bedrooms upstairs, a ground-floor diwaniya, and a shaded yard. The lease is two years, paid quarterly, and the kitchen appliances stay.",
+    descriptionAr:
+      "أربع غرف في الدور العلوي وديوانية أرضية وفناء مظلل. العقد سنتان، والدفع ربع سنوي، وأجهزة المطبخ تبقى.",
+    image: "/listings/jabriya.jpg",
+  },
+  {
+    id: "10000000-0000-4000-8000-000000000008",
+    agentId: OMAR,
+    publication: "published",
+    purpose: "sale",
+    type: "apartment",
+    governorate: "ahmadi",
+    city: "mangaf",
+    bedrooms: 2,
+    baths: 2,
+    areaSqm: 132,
+    priceKwd: 89000,
+    titleEn: "Mangaf apartment with a closed balcony",
+    titleAr: "شقة في المنقف بشرفة مغلقة",
+    descriptionEn:
+      "A 2016 apartment near the coastal road. Both bedrooms take the evening light, and there is a storage cage in the basement.",
+    descriptionAr:
+      "شقة من 2016 قرب الطريق الساحلي. غرفتا النوم تأخذان ضوء المساء، وفي القبو قفص تخزين.",
+    image: "/listings/mangaf.jpg",
+  },
+  {
+    id: "10000000-0000-4000-8000-000000000009",
+    agentId: LAYLA,
+    publication: "published",
+    purpose: "rent",
+    type: "apartment",
+    governorate: "capital",
+    city: "dasman",
+    bedrooms: 3,
+    baths: 2,
+    areaSqm: 164,
+    priceKwd: 650,
+    titleEn: "Dasman apartment above a quiet side street",
+    titleAr: "شقة في دسمان فوق شارع جانبي هادئ",
+    descriptionEn:
+      "Three bedrooms in a low building, with a reserved parking bay and a balcony large enough for a table. Available from the first of next month.",
+    descriptionAr:
+      "ثلاث غرف في مبنى منخفض، مع موقف مخصص وشرفة تتسع لطاولة. متاحة من أول الشهر القادم.",
+    image: "/listings/dasman.jpg",
+  },
+  {
+    id: "10000000-0000-4000-8000-00000000000a",
+    agentId: OMAR,
+    publication: "published",
+    purpose: "sale",
+    type: "villa",
+    governorate: "jahra",
+    city: "jahra",
+    bedrooms: 6,
+    baths: 7,
+    areaSqm: 820,
+    priceKwd: 210000,
+    titleEn: "Large villa on the Jahra farms road",
+    titleAr: "فيلا واسعة على طريق مزارع الجهراء",
+    descriptionEn:
+      "Six bedrooms, two reception halls, and a yard used as a garden. The house sits on a 1000 square metre plot with a separate side entrance.",
+    descriptionAr:
+      "ست غرف وصالتان وفناء يُستخدم حديقة. البيت على قسيمة مساحتها 1000 متر مربع بمدخل جانبي مستقل.",
+    image: "/listings/jahra.jpg",
+  },
+  {
+    id: "10000000-0000-4000-8000-00000000000b",
+    agentId: LAYLA,
+    publication: "draft",
+    purpose: "sale",
+    type: "apartment",
+    governorate: "farwaniya",
+    city: "khaitan",
+    bedrooms: 2,
+    baths: 1,
+    areaSqm: 104,
+    priceKwd: 72000,
+    titleEn: "Khaitan apartment, photos still pending",
+    titleAr: "شقة في خيطان، الصور لم تكتمل",
+    descriptionEn:
+      "A draft listing. The owner has agreed a price, and the floor plan is attached in the agent's notes. It stays hidden until an admin or Layla publishes it.",
+    descriptionAr:
+      "إعلان مسودة. وافق المالك على السعر، ومخطط الشقة في ملاحظات الوكيلة. يبقى مخفياً حتى تنشره ليلى أو الإدارة.",
+    image: "/listings/khaitan.jpg",
+  },
+];
+
+export const leads: Lead[] = [
+  {
+    id: "40000000-0000-4000-8000-000000000001",
+    propertyId: "10000000-0000-4000-8000-000000000001",
+    agentId: LAYLA,
+    name: "Hana Al-Kandari",
+    email: "hana@example.com",
+    phone: "+965 5000 0000",
+    message: "I can view the Salmiya apartment on Thursday evening.",
+    status: "new",
+    createdAt: "2026-11-28T14:30:00.000Z",
+  },
+];

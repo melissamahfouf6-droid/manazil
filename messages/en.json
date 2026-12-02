@@ -1,0 +1,152 @@
+{
+  "meta": {
+    "title": "Manazil",
+    "description": "Kuwait property listings in Arabic and English, with agent inquiries and an admin queue."
+  },
+  "nav": {
+    "listings": "Listings",
+    "dashboard": "Dashboard",
+    "signIn": "Sign in",
+    "signOut": "Sign out",
+    "language": "Language"
+  },
+  "home": {
+    "kicker": "Kuwait",
+    "title": "Listings kept in dinars, readable in either language.",
+    "lede": "Search the six governorates by type, purpose, bedrooms, and price. The stored price stays in KWD. Dollar, euro, and lira figures are a display conversion.",
+    "count": "{count} published listings",
+    "empty": "Nothing matches these filters. Clear them and the full published set comes back.",
+    "clear": "Clear filters",
+    "filters": "Filters",
+    "apply": "Show listings"
+  },
+  "filters": {
+    "governorate": "Governorate",
+    "city": "Area",
+    "type": "Property type",
+    "purpose": "Purpose",
+    "beds": "Bedrooms",
+    "min": "Minimum price",
+    "max": "Maximum price",
+    "currency": "Display currency",
+    "any": "Any"
+  },
+  "purpose": {
+    "sale": "For sale",
+    "rent": "For rent"
+  },
+  "type": {
+    "apartment": "Apartment",
+    "villa": "Villa",
+    "office": "Office",
+    "land": "Land"
+  },
+  "governorate": {
+    "capital": "Capital",
+    "hawalli": "Hawalli",
+    "farwaniya": "Farwaniya",
+    "ahmadi": "Ahmadi",
+    "jahra": "Jahra",
+    "mubarak": "Mubarak Al-Kabeer"
+  },
+  "city": {
+    "kuwait-city": "Kuwait City",
+    "sharq": "Sharq",
+    "dasman": "Dasman",
+    "salmiya": "Salmiya",
+    "jabriya": "Jabriya",
+    "bayan": "Bayan",
+    "jleeb": "Jleeb Al-Shuyoukh",
+    "khaitan": "Khaitan",
+    "fahaheel": "Fahaheel",
+    "mangaf": "Mangaf",
+    "jahra": "Jahra",
+    "sabah-al-salem": "Sabah Al-Salem"
+  },
+  "beds": {
+    "0": "None",
+    "1": "1",
+    "2": "2",
+    "3": "3",
+    "4": "4",
+    "5": "5 or more"
+  },
+  "common": {
+    "close": "Close"
+  },
+  "listing": {
+    "bedrooms": "{count, plural, one {# bedroom} other {# bedrooms}}",
+    "noBedrooms": "No bedrooms",
+    "baths": "{count, plural, one {# bath} other {# baths}}",
+    "area": "{count} m²",
+    "perMonth": "per month",
+    "agent": "Listed by {name}",
+    "draft": "This listing is a draft. Buyers cannot see it until it is published.",
+    "back": "All listings"
+  },
+  "inquiry": {
+    "title": "Ask the listing agent",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone",
+    "message": "Message",
+    "submit": "Send inquiry",
+    "sent": "The inquiry is with the listing agent, marked New.",
+    "hint": "The message is assigned to the agent on this listing. You do not choose the recipient.",
+    "errors": {
+      "name": "Enter a name.",
+      "email": "Enter a valid email.",
+      "phone": "Enter a phone number, or leave it blank.",
+      "message": "Write at least a short note, ten characters or more.",
+      "unpublished": "This listing is not accepting inquiries.",
+      "rejected": "The inquiry was not saved."
+    }
+  },
+  "publication": {
+    "draft": "Draft",
+    "published": "Published",
+    "publish": "Publish",
+    "unpublish": "Unpublish"
+  },
+  "status": {
+    "new": "New",
+    "contacted": "Contacted",
+    "viewing_scheduled": "Viewing scheduled",
+    "closed": "Closed",
+    "save": "Save status"
+  },
+  "dashboard": {
+    "title": "Desk",
+    "signedIn": "Signed in as {name}",
+    "agentNote": "You can edit your own listings and the inquiries that were routed to you.",
+    "adminNote": "You can moderate every listing and read every inquiry.",
+    "locked": "Sign in with an agent or admin role to open the desk.",
+    "listings": "Listings you can edit",
+    "leads": "Inquiries",
+    "emptyListings": "No listings on this desk.",
+    "emptyLeads": "No inquiries yet.",
+    "property": "Listing",
+    "from": "From",
+    "received": "Received",
+    "forbidden": "That change is not allowed for this account.",
+    "saved": "Status saved."
+  },
+  "login": {
+    "title": "Sign in",
+    "local": "Local stand-in. These roles exist so you can see what each policy allows. With Supabase configured, this page takes an email and password instead, and the database policies decide what comes back.",
+    "continue": "Continue as {name}",
+    "email": "Email",
+    "password": "Password",
+    "submit": "Sign in",
+    "failed": "Those credentials were not accepted."
+  },
+  "footer": {
+    "rates": "Display rates are illustrative: 1 KWD = 3.26 USD, 3.00 EUR, 112 TRY. The stored price is never rewritten."
+  },
+  "states": {
+    "loading": "Loading listings",
+    "error": "The page could not be loaded.",
+    "retry": "Try again",
+    "missing": "This listing is not available."
+  }
+}
